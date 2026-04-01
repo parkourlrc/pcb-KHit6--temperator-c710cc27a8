@@ -2,5 +2,5 @@
   (version 7)
   (lib (name "SSD1306")(type "KiCad")(uri "${KIPRJMOD}/libraries/footprints/SSD1306.pretty")(options "")(descr ""))
   (lib (name "Terminals")(type "KiCad")(uri "${KIPRJMOD}/libraries/footprints/Terminals.pretty")(options "")(descr ""))
-  (lib (name "arduino-library")(type "KiCad")(uri "${KIPRJMOD}/libraries/footprints/arduino-library.pretty")(options "")(descr ""))
+  (lib (name "arduino-library")(type "KiCad")(uri "${KIPRJMOD}/libraries/3rdparty/footprints/arduino-library.pretty")(options "")(descr ""))
 )
