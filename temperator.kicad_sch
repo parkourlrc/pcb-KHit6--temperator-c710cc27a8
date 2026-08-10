@@ -5,9 +5,9 @@
 	(uuid "d5bf862c-fc5e-4796-8e0f-6dfa96f91edc")
 	(paper "A4")
 	(title_block
-		(title "Thermal sensor-Input")
-		(date "2025-12-09")
-		(rev "1.1")
+		(title "ESP32+display+analogue inputs")
+		(date "2026-08-10")
+		(rev "1.2")
 		(company "KHit6")
 	)
 	(lib_symbols
@@ -2634,7 +2634,7 @@
 		)
 		(uuid "ff19561e-ba2d-46d7-9225-f8e362f827fb")
 	)
-	(global_label "CH05"
+	(global_label "CH07"
 		(shape output)
 		(at 254 100.33 0)
 		(fields_autoplaced yes)
@@ -2700,7 +2700,7 @@
 			)
 		)
 	)
-	(global_label "CH06"
+	(global_label "CH08"
 		(shape output)
 		(at 254 107.95 0)
 		(fields_autoplaced yes)
@@ -2722,7 +2722,7 @@
 			)
 		)
 	)
-	(global_label "CH07"
+	(global_label "CH05"
 		(shape output)
 		(at 254 120.65 0)
 		(fields_autoplaced yes)
@@ -2788,7 +2788,7 @@
 			)
 		)
 	)
-	(global_label "CH08"
+	(global_label "CH06"
 		(shape output)
 		(at 254 128.27 0)
 		(fields_autoplaced yes)
@@ -2871,7 +2871,7 @@
 			(uuid "264e496a-b6bc-4221-aa4c-817af89a88b8")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "D114")
 					(unit 1)
@@ -2938,7 +2938,7 @@
 			(uuid "15c1414f-da41-4716-883a-41064e553b80")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R122")
 					(unit 1)
@@ -3008,7 +3008,7 @@
 			(uuid "63e7e936-8970-40a9-9a05-b02fc445b2d9")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R101")
 					(unit 1)
@@ -3075,7 +3075,7 @@
 			(uuid "15c1414f-da41-4716-883a-41064e553b81")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R118")
 					(unit 1)
@@ -3145,7 +3145,7 @@
 			(uuid "63e7e936-8970-40a9-9a05-b02fc445b2da")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R108")
 					(unit 1)
@@ -3214,7 +3214,7 @@
 			(uuid "264e496a-b6bc-4221-aa4c-817af89a88b9")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "D116")
 					(unit 1)
@@ -3283,7 +3283,7 @@
 			(uuid "264e496a-b6bc-4221-aa4c-817af89a88ba")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "D115")
 					(unit 1)
@@ -3352,7 +3352,7 @@
 			(uuid "264e496a-b6bc-4221-aa4c-817af89a88bb")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "D108")
 					(unit 1)
@@ -3417,7 +3417,7 @@
 			(uuid "f881453e-d1f0-467d-9f98-a2c5c511a32b")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "#PWR0101")
 					(unit 1)
@@ -3487,7 +3487,7 @@
 			(uuid "63e7e936-8970-40a9-9a05-b02fc445b2db")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R103")
 					(unit 1)
@@ -3554,7 +3554,7 @@
 			(uuid "28a72079-0764-44e0-a2df-954473b50b25")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R111")
 					(unit 1)
@@ -3621,7 +3621,7 @@
 			(uuid "28a72079-0764-44e0-a2df-954473b50b26")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R113")
 					(unit 1)
@@ -3690,7 +3690,7 @@
 			(uuid "264e496a-b6bc-4221-aa4c-817af89a88bc")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "D102")
 					(unit 1)
@@ -3757,7 +3757,7 @@
 			(uuid "15c1414f-da41-4716-883a-41064e553b82")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R120")
 					(unit 1)
@@ -3827,7 +3827,7 @@
 			(uuid "63e7e936-8970-40a9-9a05-b02fc445b2dc")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R105")
 					(unit 1)
@@ -3909,7 +3909,7 @@
 			(uuid "45fd59e8-36b8-402f-80d4-caea7943d012")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "J102")
 					(unit 1)
@@ -3991,7 +3991,7 @@
 			(uuid "6f9a0907-be23-4572-9176-36bde7cb44f4")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "J104")
 					(unit 1)
@@ -4058,7 +4058,7 @@
 			(uuid "28a72079-0764-44e0-a2df-954473b50b27")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R117")
 					(unit 1)
@@ -4125,7 +4125,7 @@
 			(uuid "15c1414f-da41-4716-883a-41064e553b83")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R116")
 					(unit 1)
@@ -4207,7 +4207,7 @@
 			(uuid "45fd59e8-36b8-402f-80d4-caea7943d013")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "J103")
 					(unit 1)
@@ -4276,7 +4276,7 @@
 			(uuid "264e496a-b6bc-4221-aa4c-817af89a88bd")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "D110")
 					(unit 1)
@@ -4345,7 +4345,7 @@
 			(uuid "264e496a-b6bc-4221-aa4c-817af89a88be")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "D107")
 					(unit 1)
@@ -4412,7 +4412,7 @@
 			(uuid "28a72079-0764-44e0-a2df-954473b50b28")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R121")
 					(unit 1)
@@ -4479,7 +4479,7 @@
 			(uuid "15c1414f-da41-4716-883a-41064e553b84")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R112")
 					(unit 1)
@@ -4548,7 +4548,7 @@
 			(uuid "264e496a-b6bc-4221-aa4c-817af89a88bf")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "D109")
 					(unit 1)
@@ -4614,7 +4614,7 @@
 			(uuid "ead9d11e-4110-421a-883f-af0fda9e08f9")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "#PWR0102")
 					(unit 1)
@@ -4683,7 +4683,7 @@
 			(uuid "264e496a-b6bc-4221-aa4c-817af89a88c0")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "D105")
 					(unit 1)
@@ -4752,7 +4752,7 @@
 			(uuid "264e496a-b6bc-4221-aa4c-817af89a88c1")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "D104")
 					(unit 1)
@@ -4822,7 +4822,7 @@
 			(uuid "63e7e936-8970-40a9-9a05-b02fc445b2dd")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R106")
 					(unit 1)
@@ -4892,7 +4892,7 @@
 			(uuid "63e7e936-8970-40a9-9a05-b02fc445b2de")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R104")
 					(unit 1)
@@ -4961,7 +4961,7 @@
 			(uuid "264e496a-b6bc-4221-aa4c-817af89a88c2")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "D113")
 					(unit 1)
@@ -5031,7 +5031,7 @@
 			(uuid "63e7e936-8970-40a9-9a05-b02fc445b2df")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R102")
 					(unit 1)
@@ -5101,7 +5101,7 @@
 			(uuid "63e7e936-8970-40a9-9a05-b02fc445b2e0")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R107")
 					(unit 1)
@@ -5170,7 +5170,7 @@
 			(uuid "264e496a-b6bc-4221-aa4c-817af89a88c3")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "D112")
 					(unit 1)
@@ -5239,7 +5239,7 @@
 			(uuid "264e496a-b6bc-4221-aa4c-817af89a88c4")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "D101")
 					(unit 1)
@@ -5308,7 +5308,7 @@
 			(uuid "264e496a-b6bc-4221-aa4c-817af89a88c5")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "D111")
 					(unit 1)
@@ -5375,7 +5375,7 @@
 			(uuid "28a72079-0764-44e0-a2df-954473b50b29")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R109")
 					(unit 1)
@@ -5444,7 +5444,7 @@
 			(uuid "264e496a-b6bc-4221-aa4c-817af89a88c6")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "D106")
 					(unit 1)
@@ -5513,7 +5513,7 @@
 			(uuid "264e496a-b6bc-4221-aa4c-817af89a88c7")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "D103")
 					(unit 1)
@@ -5581,7 +5581,7 @@
 			(uuid "15c1414f-da41-4716-883a-41064e553b85")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R110")
 					(unit 1)
@@ -5649,7 +5649,7 @@
 			(uuid "15c1414f-da41-4716-883a-41064e553b86")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R114")
 					(unit 1)
@@ -5716,7 +5716,7 @@
 			(uuid "28a72079-0764-44e0-a2df-954473b50b2a")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R123")
 					(unit 1)
@@ -5783,7 +5783,7 @@
 			(uuid "28a72079-0764-44e0-a2df-954473b50b2b")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R119")
 					(unit 1)
@@ -5865,7 +5865,7 @@
 			(uuid "45fd59e8-36b8-402f-80d4-caea7943d014")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "J101")
 					(unit 1)
@@ -5932,7 +5932,7 @@
 			(uuid "28a72079-0764-44e0-a2df-954473b50b2c")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R115")
 					(unit 1)
@@ -5999,7 +5999,7 @@
 			(uuid "15c1414f-da41-4716-883a-41064e553b87")
 		)
 		(instances
-			(project "temperator-01"
+			(project "temperator"
 				(path "/d5bf862c-fc5e-4796-8e0f-6dfa96f91edc"
 					(reference "R124")
 					(unit 1)

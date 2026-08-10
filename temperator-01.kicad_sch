@@ -6,9 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "ESP32+display+analogue inputs")
-		(date "2025-12-09")
-		(rev "1.1")
+		(date "2026-08-10")
+		(rev "1.2")
 		(company "KHit6")
+		(comment 1 "Channel naming T5..T8 fixed, only schematics affected")
 	)
 	(lib_symbols
 		(symbol "Amplifier_Operational:MCP6004"
@@ -5061,7 +5062,7 @@
 		)
 		(uuid "ff67ea2c-60cc-4f31-967b-4eb45a74a00d")
 	)
-	(global_label "CH05"
+	(global_label "CH07"
 		(shape input)
 		(at 133.35 113.03 0)
 		(fields_autoplaced yes)
@@ -5215,7 +5216,7 @@
 			)
 		)
 	)
-	(global_label "CH08"
+	(global_label "CH06"
 		(shape input)
 		(at 133.35 110.49 0)
 		(fields_autoplaced yes)
@@ -5281,7 +5282,7 @@
 			)
 		)
 	)
-	(global_label "CH07"
+	(global_label "CH05"
 		(shape input)
 		(at 133.35 107.95 0)
 		(fields_autoplaced yes)
@@ -5325,7 +5326,7 @@
 			)
 		)
 	)
-	(global_label "CH06"
+	(global_label "CH08"
 		(shape input)
 		(at 133.35 115.57 0)
 		(fields_autoplaced yes)
